@@ -62,7 +62,7 @@ export default function CommercialGlassPage() {
       >
         <div className="absolute inset-0 bg-texasNavy/70 mix-blend-multiply" />
         <div className="absolute inset-0 bg-black/40" />
-        <div className="grain absolute inset-0 pointer-events-none z-[1]" />
+        <div className="grain absolute inset-0 pointer-events-none z-1" />
 
         <div className="relative z-10 text-center px-4 max-w-5xl mx-auto">
           <p className="hero-reveal hero-d1 text-white/90 font-bold tracking-[0.3em] mb-4 text-sm md:text-base uppercase">
@@ -79,13 +79,13 @@ export default function CommercialGlassPage() {
           <div className="hero-reveal hero-d4 flex flex-col md:flex-row gap-4 justify-center">
             <a
               href="#contact"
-              className="bg-texasRed text-white px-8 py-4 rounded font-bold uppercase tracking-wider hover:bg-red-800 transition shadow-lg transform hover:-translate-y-1"
+              className="bg-texasRed text-white px-8 py-4 rounded-sm font-bold uppercase tracking-wider hover:bg-red-800 transition shadow-lg transform hover:-translate-y-1"
             >
               Get a Bid
             </a>
             <a
               href="#interior"
-              className="border-2 border-white text-white px-8 py-4 rounded font-bold uppercase tracking-wider hover:bg-white hover:text-texasNavy transition"
+              className="border-2 border-white text-white px-8 py-4 rounded-sm font-bold uppercase tracking-wider hover:bg-white hover:text-texasNavy transition"
             >
               Interior Glass
             </a>
@@ -137,7 +137,7 @@ export default function CommercialGlassPage() {
               
               <ul className="space-y-4 mb-8">
                 <li className="flex items-start">
-                  <div className="bg-texasRed/10 p-2 rounded mr-4 mt-1">
+                  <div className="bg-texasRed/10 p-2 rounded-sm mr-4 mt-1">
                     <i className="fas fa-building text-texasRed"></i>
                   </div>
                   <div>
@@ -146,7 +146,7 @@ export default function CommercialGlassPage() {
                   </div>
                 </li>
                 <li className="flex items-start">
-                  <div className="bg-texasRed/10 p-2 rounded mr-4 mt-1">
+                  <div className="bg-texasRed/10 p-2 rounded-sm mr-4 mt-1">
                     <i className="fas fa-temperature-low text-texasRed"></i>
                   </div>
                   <div>
@@ -204,17 +204,17 @@ export default function CommercialGlassPage() {
               </p>
               
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
-                <div className="bg-white/10 p-5 rounded border border-white/10 hover:border-blue-400 transition">
+                <div className="bg-white/10 p-5 rounded-sm border border-white/10 hover:border-blue-400 transition">
                    <h5 className="font-bold text-xl text-white mb-2">Office Dividers</h5>
                    <p className="text-sm text-gray-400">Frameless 1/2&quot; glass walls for conference rooms and executive offices. Sleek U-channel or patch fittings.</p>
                 </div>
-                <div className="bg-white/10 p-5 rounded border border-white/10 hover:border-blue-400 transition">
+                <div className="bg-white/10 p-5 rounded-sm border border-white/10 hover:border-blue-400 transition">
                    <h5 className="font-bold text-xl text-white mb-2">Reception Barriers</h5>
                    <p className="text-sm text-gray-400">Custom &quot;sneeze guards&quot; and reception windows. Keep your staff safe and professional.</p>
                 </div>
               </div>
 
-              <a href="#contact" className="inline-block bg-white text-texasNavy font-bold px-8 py-3 rounded hover:bg-gray-200 transition">
+              <a href="#contact" className="inline-block bg-white text-texasNavy font-bold px-8 py-3 rounded-sm hover:bg-gray-200 transition">
                 Get Interior Quote
               </a>
             </div>
@@ -228,7 +228,7 @@ export default function CommercialGlassPage() {
                    fill
                    className="object-cover"
                  />
-                 <div className="absolute inset-0 bg-gradient-to-t from-texasNavy/90 via-transparent to-transparent"></div>
+                 <div className="absolute inset-0 bg-linear-to-t from-texasNavy/90 via-transparent to-transparent"></div>
                  <div className="absolute bottom-6 left-6">
                     <p className="font-bold text-white text-lg"><i className="fas fa-check-circle text-blue-400 mr-2"></i> 1/2&quot; Tempered Safety Glass</p>
                  </div>
@@ -267,9 +267,9 @@ export default function CommercialGlassPage() {
                 fill
                 className="object-cover transition duration-700 group-hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-linear-to-t from-black/70 via-transparent to-transparent" />
               <div className="absolute bottom-4 left-4">
-                <span className="bg-texasRed text-white text-xs font-bold uppercase tracking-widest px-3 py-1 rounded">Finished</span>
+                <span className="bg-texasRed text-white text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-sm">Finished</span>
               </div>
             </div>
 
@@ -281,9 +281,9 @@ export default function CommercialGlassPage() {
                 fill
                 className="object-cover transition duration-700 group-hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-linear-to-t from-black/70 via-transparent to-transparent" />
               <div className="absolute bottom-4 left-4">
-                <span className="bg-white/20 backdrop-blur-sm text-white text-xs font-bold uppercase tracking-widest px-3 py-1 rounded border border-white/20">Exterior</span>
+                <span className="bg-white/20 backdrop-blur-xs text-white text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-sm border border-white/20">Exterior</span>
               </div>
             </div>
 
@@ -295,9 +295,9 @@ export default function CommercialGlassPage() {
                 fill
                 className="object-cover transition duration-700 group-hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-linear-to-t from-black/70 via-transparent to-transparent" />
               <div className="absolute bottom-4 left-4">
-                <span className="bg-white/20 backdrop-blur-sm text-white text-xs font-bold uppercase tracking-widest px-3 py-1 rounded border border-white/20">Installation</span>
+                <span className="bg-white/20 backdrop-blur-xs text-white text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-sm border border-white/20">Installation</span>
               </div>
             </div>
           </div>

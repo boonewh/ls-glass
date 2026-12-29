@@ -105,7 +105,7 @@ export default function BathroomRemodelPage() {
       >
         <div className="absolute inset-0 bg-texasNavy/70 mix-blend-multiply" />
         <div className="absolute inset-0 bg-black/40" />
-        <div className="grain absolute inset-0 pointer-events-none z-[1]" />
+        <div className="grain absolute inset-0 pointer-events-none z-1" />
 
         <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
           <p className="hero-reveal hero-d1 text-yellow-400 font-bold tracking-[0.3em] mb-4 text-sm md:text-base uppercase">
@@ -120,13 +120,13 @@ export default function BathroomRemodelPage() {
           <div className="hero-reveal hero-d4 flex flex-col md:flex-row gap-4 justify-center">
             <a
               href="#contact"
-              className="bg-texasRed text-white px-8 py-4 rounded font-bold uppercase tracking-wider hover:bg-red-800 transition shadow-lg transform hover:-translate-y-1"
+              className="bg-texasRed text-white px-8 py-4 rounded-sm font-bold uppercase tracking-wider hover:bg-red-800 transition shadow-lg transform hover:-translate-y-1"
             >
               Get a Free Quote
             </a>
             <a
               href="#gallery"
-              className="border-2 border-white text-white px-8 py-4 rounded font-bold uppercase tracking-wider hover:bg-white hover:text-texasNavy transition"
+              className="border-2 border-white text-white px-8 py-4 rounded-sm font-bold uppercase tracking-wider hover:bg-white hover:text-texasNavy transition"
             >
               See Our Work
             </a>
@@ -176,7 +176,7 @@ export default function BathroomRemodelPage() {
           <div className="flex flex-col lg:flex-row gap-10 lg:gap-16 items-center">
 
             {/* Image with accent geometry — second on mobile, first on desktop */}
-            <div className="order-2 lg:order-1 lg:w-1/2 relative flex-shrink-0 w-full">
+            <div className="order-2 lg:order-1 lg:w-1/2 relative shrink-0 w-full">
               <div
                 className="h-[260px] sm:h-[380px] lg:h-[580px] rounded-lg bg-cover bg-center shadow-2xl"
                 style={{ backgroundImage: "url('/images/custom-glass-hi-res.jpg')" }}
@@ -204,7 +204,7 @@ export default function BathroomRemodelPage() {
                     style={{ transitionDelay: `${i * 90}ms` }}
                   >
                     {/* Ghost oversized number */}
-                    <span className="font-heading font-black text-4xl text-texasRed/20 group-hover:text-texasRed/60 transition duration-300 leading-none pt-0.5 min-w-[3rem] select-none">
+                    <span className="font-heading font-black text-4xl text-texasRed/20 group-hover:text-texasRed/60 transition duration-300 leading-none pt-0.5 min-w-12 select-none">
                       {item.num}
                     </span>
                     <div className="border-l-2 border-gray-100 group-hover:border-texasRed pl-5 transition-colors duration-300">
@@ -244,7 +244,7 @@ export default function BathroomRemodelPage() {
                   className="absolute inset-0 bg-cover bg-center transition duration-700 group-hover:scale-110"
                   style={{ backgroundImage: `url('${img.src}')` }}
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent" />
+                <div className="absolute inset-0 bg-linear-to-t from-black/80 to-transparent" />
                 <div className="absolute bottom-0 left-0 p-6">
                   <p className="text-white font-bold font-heading text-lg">{img.label}</p>
                 </div>

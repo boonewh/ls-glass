@@ -67,7 +67,7 @@ try {
     await new Promise(resolve => setTimeout(resolve, 250));
   }
   assert(ready);
-  await check('seven public pages,18 images, metadata/schema/sitemap/robots/404', () => new Promise((resolve, reject) => {
+  await check('eight public pages,18 images, metadata/schema/sitemap/robots/404', () => new Promise((resolve, reject) => {
     const child = spawn(process.execPath, ['scripts/check-seo.mjs', base], {cwd: root, env, stdio: 'inherit', windowsHide: true});
     child.on('error', reject); child.on('exit', code => code === 0 ? resolve() : reject(Error('Site checks failed: ' + code)));
   }));

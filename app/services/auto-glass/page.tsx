@@ -61,7 +61,7 @@ export default function AutoGlassPage() {
       >
         <div className="absolute inset-0 bg-texasNavy/60 mix-blend-multiply" />
         <div className="absolute inset-0 bg-black/30" />
-        <div className="grain absolute inset-0 pointer-events-none z-[1]" />
+        <div className="grain absolute inset-0 pointer-events-none z-1" />
 
         <div className="relative z-10 text-center px-4 max-w-5xl mx-auto">
           <p className="hero-reveal hero-d1 text-white/90 font-bold tracking-[0.3em] mb-4 text-sm md:text-base uppercase">
@@ -78,13 +78,13 @@ export default function AutoGlassPage() {
           <div className="hero-reveal hero-d4 flex flex-col md:flex-row gap-4 justify-center">
             <a
               href="#contact"
-              className="bg-texasRed text-white px-8 py-4 rounded font-bold uppercase tracking-wider hover:bg-red-800 transition shadow-lg transform hover:-translate-y-1"
+              className="bg-texasRed text-white px-8 py-4 rounded-sm font-bold uppercase tracking-wider hover:bg-red-800 transition shadow-lg transform hover:-translate-y-1"
             >
               Get a Quote
             </a>
             <a
               href="#chip"
-              className="border-2 border-white text-white px-8 py-4 rounded font-bold uppercase tracking-wider hover:bg-white hover:text-texasNavy transition"
+              className="border-2 border-white text-white px-8 py-4 rounded-sm font-bold uppercase tracking-wider hover:bg-white hover:text-texasNavy transition"
             >
               Chip Repair
             </a>
@@ -230,7 +230,7 @@ export default function AutoGlassPage() {
                 </li>
               </ul>
 
-              <a href="tel:4323163142" className="inline-flex items-center gap-2 bg-white text-texasNavy font-bold px-8 py-3 rounded hover:bg-gray-200 transition">
+              <a href="tel:4323163142" className="inline-flex items-center gap-2 bg-white text-texasNavy font-bold px-8 py-3 rounded-sm hover:bg-gray-200 transition">
                 <i className="fas fa-phone"></i> Call for Dispatch
               </a>
             </div>

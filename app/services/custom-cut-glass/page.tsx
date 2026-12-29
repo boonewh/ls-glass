@@ -88,10 +88,10 @@ export default function CustomCutGlassPage() {
       >
         <div className="absolute inset-0 bg-texasNavy/60 mix-blend-multiply" />
         <div className="absolute inset-0 bg-black/40" />
-        <div className="grain absolute inset-0 pointer-events-none z-[1]" />
+        <div className="grain absolute inset-0 pointer-events-none z-1" />
 
         <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
-          <p className="hero-reveal hero-d1 text-texasRed font-bold tracking-[0.3em] mb-4 text-sm md:text-base uppercase bg-white/10 inline-block px-4 py-1 rounded backdrop-blur-sm">
+          <p className="hero-reveal hero-d1 text-texasRed font-bold tracking-[0.3em] mb-4 text-sm md:text-base uppercase bg-white/10 inline-block px-4 py-1 rounded-sm backdrop-blur-xs">
             Odessa & Midland
           </p>
           <h1 className="hero-reveal hero-d2 font-heading font-bold text-5xl md:text-7xl text-white mb-6 leading-tight text-shadow tracking-tight">
@@ -103,7 +103,7 @@ export default function CustomCutGlassPage() {
           <div className="hero-reveal hero-d4">
             <a
               href="#contact"
-              className="bg-texasRed text-white px-8 py-4 rounded font-bold uppercase tracking-wider hover:bg-red-800 transition shadow-lg transform hover:-translate-y-1"
+              className="bg-texasRed text-white px-8 py-4 rounded-sm font-bold uppercase tracking-wider hover:bg-red-800 transition shadow-lg transform hover:-translate-y-1"
             >
               Get a Quote
             </a>
@@ -153,7 +153,7 @@ export default function CustomCutGlassPage() {
               <div className="grid grid-cols-1 gap-6">
                 {flatGlassServices.map((item, i) => (
                   <div key={i} className="flex gap-4">
-                    <div className="w-2 h-2 mt-2.5 bg-texasRed rounded-full flex-shrink-0" />
+                    <div className="w-2 h-2 mt-2.5 bg-texasRed rounded-full shrink-0" />
                     <div>
                       <h3 className="font-bold text-lg text-texasNavy">{item.title}</h3>
                       <p className="text-gray-600 text-sm">{item.desc}</p>
@@ -232,14 +232,14 @@ export default function CustomCutGlassPage() {
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
                 {/* Mirrors */}
-                <div className="bg-white/5 p-6 rounded border border-white/10 hover:border-texasRed transition">
+                <div className="bg-white/5 p-6 rounded-sm border border-white/10 hover:border-texasRed transition">
                    <h4 className="font-bold text-white text-xl mb-2">Custom Mirrors</h4>
                    <p className="text-sm text-gray-400">
                      From wall-to-wall gym mirrors to custom vanity shapes. We cut around outlets and lights for a perfect fit.
                    </p>
                 </div>
                 {/* Cabinet Glass */}
-                <div className="bg-white/5 p-6 rounded border border-white/10 hover:border-texasRed transition">
+                <div className="bg-white/5 p-6 rounded-sm border border-white/10 hover:border-texasRed transition">
                    <h4 className="font-bold text-white text-xl mb-2">Cabinet Inserts</h4>
                    <p className="text-sm text-gray-400">
                      Upgrade kitchen cabinets with decorative glass. We stock Rain, Reeded (Fluted), Frosted, and more.
@@ -249,7 +249,7 @@ export default function CustomCutGlassPage() {
 
               <a 
                 href="#contact"
-                className="inline-flex items-center gap-2 bg-white text-slate-900 px-8 py-3 rounded font-bold hover:bg-texasRed hover:text-white transition duration-300"
+                className="inline-flex items-center gap-2 bg-white text-slate-900 px-8 py-3 rounded-sm font-bold hover:bg-texasRed hover:text-white transition duration-300"
               >
                 Explore Patterns &rarr;
               </a>
@@ -296,7 +296,7 @@ export default function CustomCutGlassPage() {
                  fill
                  className="object-cover"
                />
-               <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-8">
+               <div className="absolute inset-0 bg-linear-to-t from-black/60 to-transparent flex items-end p-8">
                  <p className="text-white font-medium">
                    <i className="fas fa-info-circle mr-2 text-texasRed"></i>
                    We also drill holes for standoffs and cables.
@@ -312,7 +312,7 @@ export default function CustomCutGlassPage() {
       <section className="py-12 bg-gray-50 border-t border-gray-200">
         <div className="max-w-7xl mx-auto px-4">
           <h3 className="text-center font-heading font-bold text-2xl text-texasNavy mb-8">RECENT CUSTOM PROJECTS</h3>
-          <div ref={galleryRef} className="grid grid-cols-2 md:grid-cols-4 gap-4 h-64 md:h-80">*/}
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 h-64 md:h-80">*/}
             {/* Gallery Item 1 
             <div className="relative rounded-lg overflow-hidden group cursor-pointer">
               <Image src="/images/custom-gallery-1.jpg" fill alt="Custom Project 1" className="object-cover transition group-hover:scale-110" />

@@ -53,14 +53,14 @@ export default function Navbar() {
       className={`fixed w-full z-40 transition-all duration-300 ${
         scrolled
           ? "bg-texasNavy shadow-md"
-          : "bg-gradient-to-b from-black/80 to-transparent"
+          : "bg-linear-to-b from-black/80 to-transparent"
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center py-[5px]">
 
           {/* Logo → home */}
-          <div className="flex-shrink-0">
+          <div className="shrink-0">
             <Link href="/">
               <Image
                 src="/images/lone-star-logo-small.png"
@@ -91,7 +91,7 @@ export default function Navbar() {
               </button>
 
               {servicesOpen && (
-                <div className="absolute top-full left-1/2 -translate-x-1/2 mt-4 bg-white rounded shadow-2xl py-2 min-w-[220px] z-50">
+                <div className="absolute top-full left-1/2 -translate-x-1/2 mt-4 bg-white rounded-sm shadow-2xl py-2 min-w-[220px] z-50">
                   {services.map((s) => (
                     <Link
                       key={s.href}
@@ -123,7 +123,7 @@ export default function Navbar() {
 
             <Link
               href="/#contact"
-              className="px-5 py-2 border-2 border-white text-white font-bold rounded hover:bg-white hover:text-texasNavy transition uppercase text-sm"
+              className="px-5 py-2 border-2 border-white text-white font-bold rounded-sm hover:bg-white hover:text-texasNavy transition uppercase text-sm"
             >
               Get Quote
             </Link>
@@ -133,7 +133,7 @@ export default function Navbar() {
           <div className="md:hidden flex items-center">
             <button
               onClick={toggleMobile}
-              className="text-white hover:text-gray-300 focus:outline-none"
+              className="text-white hover:text-gray-300 focus:outline-hidden"
               aria-label={mobileOpen ? "Close menu" : "Open menu"}
             >
               <i className={`fas ${mobileOpen ? "fa-times" : "fa-bars"} text-2xl`}></i>

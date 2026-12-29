@@ -98,7 +98,7 @@ export default function HowItWorks() {
         <div className="text-center mt-16">
           <a
             href="#contact"
-            className="inline-block bg-texasRed text-white px-10 py-4 rounded font-bold uppercase tracking-wider hover:bg-red-800 transition shadow-lg transform hover:-translate-y-1"
+            className="inline-block bg-texasRed text-white px-10 py-4 rounded-sm font-bold uppercase tracking-wider hover:bg-red-800 transition shadow-lg transform hover:-translate-y-1"
           >
             Start with a Free Consultation
           </a>

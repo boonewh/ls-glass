@@ -7,6 +7,7 @@ import ContactSection from "@/components/ContactSection";
 import HowItWorks from "@/components/HowItWorks";
 import Testimonials from "@/components/Testimonials";
 import MapEmbed from "@/components/MapEmbed";
+import { bartlesville } from "@/lib/seo";
 
 /* Reusable diagonal section divider */
 function Divider({ top, bottom }: { top: string; bottom: string }) {
@@ -72,18 +73,18 @@ export default function Home() {
         <div className="absolute inset-0 bg-texasNavy/70 mix-blend-multiply" />
         <div className="absolute inset-0 bg-black/40" />
         {/* Grain texture overlay */}
-        <div className="grain absolute inset-0 pointer-events-none z-[1]" />
+        <div className="grain absolute inset-0 pointer-events-none z-1" />
 
         <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
           <p className="hero-reveal hero-d1 text-yellow-400 font-bold tracking-[0.3em] mb-4 text-sm md:text-base">
             SERVING ODESSA &amp; MIDLAND
           </p>
-          <a
-            href="#contact"
+          <Link
+            href={bartlesville.path}
             className="hero-reveal hero-d1 inline-block text-white text-base md:text-lg underline underline-offset-4 hover:text-yellow-400 transition mb-8"
           >
-            Announcing our new location in Bartlesville, Oklahoma
-          </a>
+            Our Bartlesville, Oklahoma location
+          </Link>
           <h1 className="hero-reveal hero-d2 font-heading font-bold text-5xl md:text-7xl text-white mb-6 leading-tight text-shadow tracking-tight">
             GLASS PERFECTION.<br />NO COMPROMISE.
           </h1>
@@ -93,13 +94,13 @@ export default function Home() {
           <div className="hero-reveal hero-d4 flex flex-col md:flex-row gap-4 justify-center">
             <a
               href="#contact"
-              className="bg-texasRed text-white px-8 py-4 rounded font-bold uppercase tracking-wider hover:bg-red-800 transition shadow-lg transform hover:-translate-y-1"
+              className="bg-texasRed text-white px-8 py-4 rounded-sm font-bold uppercase tracking-wider hover:bg-red-800 transition shadow-lg transform hover:-translate-y-1"
             >
               Request Free Quote
             </a>
             <a
               href="#services"
-              className="border-2 border-white text-white px-8 py-4 rounded font-bold uppercase tracking-wider hover:bg-white hover:text-texasNavy transition"
+              className="border-2 border-white text-white px-8 py-4 rounded-sm font-bold uppercase tracking-wider hover:bg-white hover:text-texasNavy transition"
             >
               Our Services
             </a>
@@ -155,7 +156,7 @@ export default function Home() {
                 className="absolute inset-0 bg-cover bg-center transition duration-700 transform group-hover:scale-110"
                 style={{ backgroundImage: "url('/images/bathroom-remodel.jpg')" }}
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-texasNavy/90 via-texasNavy/40 to-transparent" />
+              <div className="absolute inset-0 bg-linear-to-t from-texasNavy/90 via-texasNavy/40 to-transparent" />
               <div className="absolute bottom-0 left-0 p-8 w-full">
                 <h3 className="font-heading font-bold text-white mb-3 leading-tight text-2xl md:text-3xl lg:text-4xl">
                   Custom Showers &amp;<br />Bathroom Remodels
@@ -181,7 +182,7 @@ export default function Home() {
                 className="absolute inset-0 bg-cover bg-center transition duration-700 transform group-hover:scale-110"
                 style={{ backgroundImage: "url('/images/custom-bath-glass.jpg')" }}
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-texasNavy/90 via-texasNavy/40 to-transparent" />
+              <div className="absolute inset-0 bg-linear-to-t from-texasNavy/90 via-texasNavy/40 to-transparent" />
               <div className="absolute bottom-0 left-0 p-8 w-full">
                 <h3 className="font-heading font-bold text-white mb-3 leading-tight text-2xl md:text-3xl lg:text-4xl">
                   Residential Glass
@@ -205,7 +206,7 @@ export default function Home() {
                 className="absolute inset-0 bg-cover bg-center transition duration-700 transform group-hover:scale-110"
                 style={{ backgroundImage: "url('/images/custom-shower.jpg')" }}
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent" />
+              <div className="absolute inset-0 bg-linear-to-t from-black/90 to-transparent" />
               <div className="absolute bottom-0 left-0 p-6">
                 <i className="fas fa-cut text-texasRed text-2xl mb-3" />
                 <h3 className="font-heading font-bold text-2xl text-white mb-2">Custom Cut Glass</h3>
@@ -224,7 +225,7 @@ export default function Home() {
                 className="absolute inset-0 bg-cover bg-center transition duration-700 transform group-hover:scale-110"
                 style={{ backgroundImage: "url('/images/commercial.jpg')" }}
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent" />
+              <div className="absolute inset-0 bg-linear-to-t from-black/90 to-transparent" />
               <div className="absolute bottom-0 left-0 p-6">
                 <i className="fas fa-building text-texasRed text-2xl mb-3" />
                 <h3 className="font-heading font-bold text-2xl text-white mb-2">Commercial</h3>
@@ -243,7 +244,7 @@ export default function Home() {
                 className="absolute inset-0 bg-cover bg-center transition duration-700 transform group-hover:scale-110"
                 style={{ backgroundImage: "url('/images/auto-glass.jpg')" }}
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent" />
+              <div className="absolute inset-0 bg-linear-to-t from-black/90 to-transparent" />
               <div className="absolute bottom-0 left-0 p-6">
                 <i className="fas fa-car text-texasRed text-2xl mb-3" />
                 <h3 className="font-heading font-bold text-2xl text-white mb-2">Auto Glass</h3>
@@ -262,7 +263,7 @@ export default function Home() {
                 className="absolute inset-0 bg-cover bg-center transition duration-700 transform group-hover:scale-110"
                 style={{ backgroundImage: "url('/images/big-cat2.jpg')" }}
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent" />
+              <div className="absolute inset-0 bg-linear-to-t from-black/90 to-transparent" />
               <div className="absolute bottom-0 left-0 p-6">
                 <i className="fas fa-hard-hat text-texasRed text-2xl mb-3" />
                 <h3 className="font-heading font-bold text-2xl text-white mb-2">Oilfield &amp; Heavy Equipment</h3>

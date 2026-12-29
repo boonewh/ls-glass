@@ -1,6 +1,8 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
+import { bartlesville } from "@/lib/seo";
 import {CONTACT_LIMITS, CONTACT_SERVICES, contactService} from "@/lib/contact-services";
 
 interface ContactSectionProps {
@@ -50,7 +52,7 @@ export default function ContactSection({ selectedService }: ContactSectionProps)
   };
 
   const inputClass =
-    "w-full p-3 border border-gray-300 rounded focus:outline-none focus:border-l-4 focus:border-texasRed bg-gray-50 transition-all duration-150";
+    "w-full p-3 border border-gray-300 rounded-sm focus:outline-hidden focus:border-l-4 focus:border-texasRed bg-gray-50 transition-all duration-150";
 
   return (
     <section id="contact" className="bg-slate-900 py-20 text-white scroll-mt-24">
@@ -109,10 +111,14 @@ export default function ContactSection({ selectedService }: ContactSectionProps)
                   <i className="fas fa-map-marker-alt text-xl" aria-hidden="true"></i>
                 </div>
                 <div>
-                  <h4 className="font-bold text-xl">Oklahoma — Bartlesville</h4>
+                  <h4 className="font-bold text-xl">
+                    <Link href={bartlesville.path} className="underline underline-offset-4 hover:text-white">
+                      Oklahoma — Bartlesville
+                    </Link>
+                  </h4>
                   <p className="text-gray-300">
-                    1781 W 14th St.<br />
-                    Bartlesville, OK 74003
+                    {bartlesville.street}<br />
+                    {bartlesville.city}, {bartlesville.state} {bartlesville.zip}
                   </p>
                   <p className="text-gray-400 text-sm mt-3">
                     For inquiries, select Bartlesville in the form and tell us about your project.
@@ -243,7 +249,7 @@ export default function ContactSection({ selectedService }: ContactSectionProps)
                 <button
                   type="submit"
                   disabled={status === "sending"}
-                  className="w-full bg-texasRed text-white font-bold py-4 rounded hover:bg-red-800 transition transform hover:scale-[1.02] shadow-lg disabled:opacity-60 disabled:cursor-not-allowed disabled:transform-none"
+                  className="w-full bg-texasRed text-white font-bold py-4 rounded-sm hover:bg-red-800 transition enabled:hover:scale-[1.02] shadow-lg disabled:opacity-60 disabled:cursor-not-allowed"
                 >
                   {status === "sending" ? (
                     <span className="flex items-center justify-center gap-2">

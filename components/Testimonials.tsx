@@ -81,7 +81,7 @@ export default function Testimonials() {
 
               {t.fullText && (
                 <details className="mb-6 text-sm text-gray-600">
-                  <summary className="cursor-pointer font-semibold text-texasNavy hover:text-texasRed focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">
+                  <summary className="cursor-pointer font-semibold text-texasNavy hover:text-texasRed focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-4">
                     Review excerpt — read full review
                   </summary>
                   <p className="mt-4 leading-relaxed whitespace-pre-line">{t.fullText}</p>
