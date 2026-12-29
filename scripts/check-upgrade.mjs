@@ -67,7 +67,7 @@ try {
     await new Promise(resolve => setTimeout(resolve, 250));
   }
   assert(ready);
-  await check('seven public pages,18 images, metadata/schema/sitemap/robots/404', () => new Promise((resolve, reject) => {
+  await check('eight public pages,18 images, metadata/schema/sitemap/robots/404', () => new Promise((resolve, reject) => {
     const child = spawn(process.execPath, ['scripts/check-seo.mjs', base], {cwd: root, env, stdio: 'inherit', windowsHide: true});
     child.on('error', reject); child.on('exit', code => code === 0 ? resolve() : reject(Error('Site checks failed: ' + code)));
   }));
@@ -111,11 +111,16 @@ try {
   for (const [name, options] of [['desktop', {viewport: {width: 1440, height: 1000}}], ['mobile', {...devices['iPhone 13']}]]) {
     const context = await browser.newContext({...options, reducedMotion: 'reduce', serviceWorkers: 'block'});
     const errors = [], unexpected = [], failed = [];
+    let loadedContainer = false;
     await context.route('**/*', async route => {
       const url = new URL(route.request().url());
       if (url.origin === base) {
         if (browserFailure && url.pathname === '/api/contact' && route.request().method() === 'POST') return route.abort('failed');
         return route.continue();
+      }
+      if (url.href === 'https://www.googletagmanager.com/gtm.js?id=GTM-WNF393Z6') {
+        loadedContainer = true;
+        return route.fulfill({status: 200, contentType: 'application/javascript', body: ''});
       }
       if (url.hostname === 'maps.google.com') return route.fulfill({status: 200, contentType: 'text/html', body: '<!doctype html><title>Local map placeholder</title>'});
       if ((url.hostname === 'cdnjs.cloudflare.com' && url.pathname.startsWith('/ajax/libs/font-awesome/6.0.0/')) || url.href === 'https://www.transparenttextures.com/patterns/carbon-fibre.png') {
@@ -169,6 +174,7 @@ try {
       browserFailure = false; await send(page); await accepted(page); assert.equal(deliveries.length, count + 1);
       assert.equal(deliveries.at(-1).subject, 'New Quote Request — Heavy Equipment Glass');
     });
+    assert(loadedContainer, name + ': the page requested the Google Tag Manager container');
     assert.deepEqual(errors, []); assert.deepEqual(unexpected, []); assert.deepEqual(failed, []); await context.close();
   }
   assert.deepEqual(fixtureErrors, []);

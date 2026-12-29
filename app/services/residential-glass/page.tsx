@@ -62,7 +62,7 @@ export default function ResidentialGlassPage() {
       >
         <div className="absolute inset-0 bg-texasNavy/60 mix-blend-multiply" />
         <div className="absolute inset-0 bg-black/30" />
-        <div className="grain absolute inset-0 pointer-events-none z-[1]" />
+        <div className="grain absolute inset-0 pointer-events-none z-1" />
 
         <div className="relative z-10 text-center px-4 max-w-5xl mx-auto">
           <p className="hero-reveal hero-d1 text-white/90 font-bold tracking-[0.3em] mb-4 text-sm md:text-base uppercase">
@@ -79,13 +79,13 @@ export default function ResidentialGlassPage() {
           <div className="hero-reveal hero-d4 flex flex-col md:flex-row gap-4 justify-center">
             <a
               href="#repair"
-              className="bg-texasRed text-white px-8 py-4 rounded font-bold uppercase tracking-wider hover:bg-red-800 transition shadow-lg transform hover:-translate-y-1"
+              className="bg-texasRed text-white px-8 py-4 rounded-sm font-bold uppercase tracking-wider hover:bg-red-800 transition shadow-lg transform hover:-translate-y-1"
             >
               Need a Repair?
             </a>
             <a
               href="#upgrade"
-              className="bg-white text-texasNavy px-8 py-4 rounded font-bold uppercase tracking-wider hover:bg-gray-100 transition shadow-lg transform hover:-translate-y-1"
+              className="bg-white text-texasNavy px-8 py-4 rounded-sm font-bold uppercase tracking-wider hover:bg-gray-100 transition shadow-lg transform hover:-translate-y-1"
             >
               Want an Upgrade?
             </a>
@@ -127,7 +127,7 @@ export default function ResidentialGlassPage() {
             
             {/* TEXT CONTENT - Selling the "Glass Only" concept */}
             <div className="w-full lg:w-1/2 order-2 lg:order-1">
-              <div className="inline-block bg-texasRed text-white text-xs font-bold px-3 py-1 rounded mb-4 uppercase tracking-widest">
+              <div className="inline-block bg-texasRed text-white text-xs font-bold px-3 py-1 rounded-sm mb-4 uppercase tracking-widest">
                 The Lone Star Difference
               </div>
               <h2 className="font-heading font-black text-3xl md:text-5xl text-texasNavy mb-6 leading-tight">
@@ -141,7 +141,7 @@ export default function ResidentialGlassPage() {
                 At Lone Star, we specialize in <strong>Glass-Only Replacement</strong>. We carefully pop out your old glass unit (IGU) and install a brand new, nitrogen-sealed unit into your existing frame.
               </p>
               
-              <div className="bg-white p-6 rounded-lg border-l-4 border-texasRed shadow-sm">
+              <div className="bg-white p-6 rounded-lg border-l-4 border-texasRed shadow-xs">
                 <ul className="space-y-3">
                   <li className="flex items-center text-texasNavy font-bold">
                     <i className="fas fa-check-circle text-green-500 mr-3 text-xl"></i>
@@ -161,7 +161,7 @@ export default function ResidentialGlassPage() {
 
             {/* IMAGE - The provided image, cropped Landscape */}
             <div className="lg:w-1/2 w-full order-1 lg:order-2">
-              <div className="relative w-full aspect-[16/9] md:aspect-[1/1] rounded-lg overflow-hidden shadow-2xl border-4 border-white">
+              <div className="relative w-full aspect-video md:aspect-square rounded-lg overflow-hidden shadow-2xl border-4 border-white">
                 <Image 
                   src="/images/residential-hero.jpg" 
                   alt="Lone Star Glass Only Replacement - Completed Project"
@@ -203,7 +203,7 @@ export default function ResidentialGlassPage() {
                 <li className="flex items-center text-sm text-gray-700"><i className="fas fa-check text-red-500 mr-3"></i> Single &amp; Double Pane Repair</li>
                 <li className="flex items-center text-sm text-gray-700"><i className="fas fa-check text-red-500 mr-3"></i> Mechanism &amp; Lock Fixes</li>
               </ul>
-              <a href="#contact" className="mt-auto w-full py-3 bg-texasRed text-white font-bold rounded hover:bg-red-800 transition">
+              <a href="#contact" className="mt-auto w-full py-3 bg-texasRed text-white font-bold rounded-sm hover:bg-red-800 transition">
                 Request Repair
               </a>
             </div>
@@ -222,7 +222,7 @@ export default function ResidentialGlassPage() {
                 <li className="flex items-center text-sm text-gray-200"><i className="fas fa-check text-blue-400 mr-3"></i> Install Energy Efficient Low-E</li>
                 <li className="flex items-center text-sm text-gray-200"><i className="fas fa-check text-blue-400 mr-3"></i> Modernize Old Frames</li>
               </ul>
-              <a href="#contact" className="mt-auto w-full py-3 bg-white text-texasNavy font-bold rounded hover:bg-gray-100 transition">
+              <a href="#contact" className="mt-auto w-full py-3 bg-white text-texasNavy font-bold rounded-sm hover:bg-gray-100 transition">
                 Start My Upgrade
               </a>
             </div>

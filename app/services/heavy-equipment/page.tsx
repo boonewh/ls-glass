@@ -65,7 +65,7 @@ export default function OilfieldPage() {
         <div className="absolute inset-0 opacity-10 pointer-events-none bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')]"></div>
 
         <div className="relative z-10 text-center px-4 max-w-5xl mx-auto">
-          <p className="hero-reveal hero-d1 text-texasRed font-bold tracking-[0.3em] mb-4 text-sm md:text-base uppercase bg-black/50 inline-block px-4 py-1 rounded backdrop-blur-sm border border-texasRed/30">
+          <p className="hero-reveal hero-d1 text-texasRed font-bold tracking-[0.3em] mb-4 text-sm md:text-base uppercase bg-black/50 inline-block px-4 py-1 rounded-sm backdrop-blur-xs border border-texasRed/30">
             Permian Basin Service
           </p>
           <h1 className="hero-reveal hero-d2 font-heading font-black text-4xl md:text-6xl lg:text-7xl text-white mb-6 leading-tight text-shadow tracking-tight">
@@ -79,13 +79,13 @@ export default function OilfieldPage() {
           <div className="hero-reveal hero-d4 flex flex-col md:flex-row gap-4 justify-center">
             <a
               href="tel:4323163142"
-              className="bg-texasRed text-white px-8 py-4 rounded font-bold uppercase tracking-wider hover:bg-red-800 transition shadow-lg transform hover:-translate-y-1 flex items-center justify-center gap-2"
+              className="bg-texasRed text-white px-8 py-4 rounded-sm font-bold uppercase tracking-wider hover:bg-red-800 transition shadow-lg transform hover:-translate-y-1 flex items-center justify-center gap-2"
             >
               <i className="fas fa-phone"></i> Call Dispatch
             </a>
             <a
               href="#machinery"
-              className="border-2 border-white text-white px-8 py-4 rounded font-bold uppercase tracking-wider hover:bg-white hover:text-texasNavy transition"
+              className="border-2 border-white text-white px-8 py-4 rounded-sm font-bold uppercase tracking-wider hover:bg-white hover:text-texasNavy transition"
             >
               Capabilities
             </a>
@@ -123,7 +123,7 @@ export default function OilfieldPage() {
               </p>
               <a
                 href="tel:4323163142"
-                className="inline-flex items-center gap-3 bg-texasRed text-white px-8 py-4 rounded font-bold uppercase tracking-wider hover:bg-red-800 transition shadow-lg transform hover:-translate-y-1 mt-2"
+                className="inline-flex items-center gap-3 bg-texasRed text-white px-8 py-4 rounded-sm font-bold uppercase tracking-wider hover:bg-red-800 transition shadow-lg transform hover:-translate-y-1 mt-2"
               >
                 <i className="fas fa-phone"></i> Call When the Glass Goes
               </a>
@@ -176,7 +176,7 @@ export default function OilfieldPage() {
                 fill
                 className="object-cover object-top transition duration-700 group-hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent" />
+              <div className="absolute inset-0 bg-linear-to-t from-black/70 to-transparent" />
             </div>
 
             {/* Image 2: Installation */}
@@ -187,7 +187,7 @@ export default function OilfieldPage() {
                 fill
                 className="object-cover object-bottom transition duration-700 group-hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent" />
+              <div className="absolute inset-0 bg-linear-to-t from-black/70 to-transparent" />
             </div>
 
           </div>
@@ -207,7 +207,7 @@ export default function OilfieldPage() {
               <p className="text-gray-300 leading-relaxed">
                 Bring us the measurements or the broken piece and we&apos;ll cut the replacement to fit. We work with rig crews and operators to get it coordinated — so the rig gets back to making hole.
               </p>
-              <div className="mt-8 bg-white/10 border-l-4 border-texasRed p-5 rounded">
+              <div className="mt-8 bg-white/10 border-l-4 border-texasRed p-5 rounded-sm">
                 <p className="text-white font-bold italic">
                   &ldquo;We don&apos;t back down from the hard jobs. We figure out the logistics and get the glass in safely.&rdquo;
                 </p>

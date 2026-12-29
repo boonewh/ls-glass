@@ -4,9 +4,11 @@ import { readdir } from "node:fs/promises";
 // Check server-rendered output; no browser execution or external requests needed.
 const base = process.argv[2] || "http://127.0.0.1:3000";
 const site = "https://www.lsglassandshower.com";
+const bartlesvillePath = "/locations/bartlesville-ok";
+const containerUrl = "https://www.googletagmanager.com/gtm.js?id=GTM-WNF393Z6";
 const serviceSlugs = (await readdir(new URL("../app/services/", import.meta.url), { withFileTypes: true }))
   .filter((entry) => entry.isDirectory()).map((entry) => entry.name);
-const paths = ["/", ...serviceSlugs.map((slug) => `/services/${slug}`)];
+const paths = ["/", bartlesvillePath, ...serviceSlugs.map((slug) => `/services/${slug}`)];
 const decode = (text) => text.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'");
 const attributes = (tag) => Object.fromEntries([...tag.matchAll(/([\w:-]+)="([^"]*)"/g)].map(([, key, value]) => [key, decode(value)]));
 const titles = new Set();
@@ -23,6 +25,10 @@ for (const path of paths) {
   const html = await (await get(path)).text();
   const head = html.match(/<head>([\s\S]*?)<\/head>/)?.[1];
   assert.ok(head, `${path}: server-rendered head`);
+  const scripts = [...head.matchAll(/<script\b[^>]*>/g)].map(([tag]) => attributes(tag));
+  assert.equal(scripts.filter((script) => script.src === containerUrl).length, 1, `${path}: one GTM container script in head`);
+  assert.equal(scripts.filter((script) => script.id === "google-tag-init").length, 1, `${path}: one Google tag initializer in head`);
+  assert.ok(scripts.findIndex((script) => script.id === "google-tag-init") < scripts.findIndex((script) => script.src === containerUrl), `${path}: Google tag initializer precedes the container`);
   const titleMatches = [...head.matchAll(/<title>(.*?)<\/title>/g)];
   assert.equal(titleMatches.length, 1, `${path}: one title`);
   const title = decode(titleMatches[0][1]);
@@ -64,11 +70,20 @@ for (const path of paths) {
   const oklahoma = businesses.find((node) => node.address.addressLocality === "Bartlesville");
   assert.equal(odessa.telephone, "+14323163142");
   assert.equal(oklahoma.address.streetAddress, "1781 W 14th St.");
+  assert.equal(oklahoma.url, site + bartlesvillePath);
   for (const key of ["telephone", "email", "geo", "openingHoursSpecification", "hasOfferCatalog", "areaServed"]) {
     assert.equal(oklahoma[key], undefined, `${path}: no unconfirmed Oklahoma ${key}`);
   }
   assert.ok(graphs.every((node) => !node.aggregateRating && !node.review), "No self-serving review markup");
-  if (path !== "/") {
+  if (path === "/") {
+    assert.ok(html.includes(`href="${bartlesvillePath}"`), "homepage links to Bartlesville");
+  }
+  if (path === bartlesvillePath) {
+    assert.match(html, /<h1[^>]*>[^<]*Bartlesville, Oklahoma/);
+    assert.ok(html.includes(oklahoma.address.streetAddress), "Bartlesville address is visible");
+    assert.ok(html.includes('href="/#contact"'), "Bartlesville page links to the quote form");
+  }
+  if (path.startsWith("/services/")) {
     const service = graphs.find((node) => node["@type"] === "Service");
     assert.equal(service.url, site + path);
     assert.equal(service.provider["@id"], odessa["@id"]);

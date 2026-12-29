@@ -31,9 +31,9 @@ npm run check:upgrade
 
 The upgrade check starts its own loopback app/mock Resend servers and uses only
 a synthetic key. Both-location email sends/errors and desktop/mobile quote flows
-exercise the real API/SDK without delivering email. Google Maps is stubbed;
+exercise the real API/SDK without delivering email. Google Maps and Tag Manager are stubbed;
 declared public Font Awesome/decorative assets may be downloaded. The helper also
-runs the existing seven-page/image/metadata checks. Screenshots/results are ignored
+runs the existing eight-page/image/metadata checks. Screenshots/results are ignored
 under `test-results/`. It uses an existing production build and stops its servers.
 
 The shared service definitions include the old homepage aliases. Keep service

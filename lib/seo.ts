@@ -2,6 +2,13 @@ import type { Metadata } from "next";
 
 export const SITE_URL = "https://www.lsglassandshower.com";
 export const SITE_NAME = "Lone Star Glass & Shower";
+export const bartlesville = {
+  path: "/locations/bartlesville-ok",
+  street: "1781 W 14th St.",
+  city: "Bartlesville",
+  state: "OK",
+  zip: "74003",
+};
 export const SOCIAL_IMAGE = {
   url: `${SITE_URL}/opengraph-image`,
   width: 1200,
@@ -138,15 +145,15 @@ export const businessSchema = {
       "@type": "LocalBusiness",
       "@id": `${SITE_URL}/#bartlesville`,
       name: SITE_NAME,
-      url: `${SITE_URL}/#contact`,
+      url: `${SITE_URL}${bartlesville.path}`,
       parentOrganization: { "@id": `${SITE_URL}/#organization` },
       image: `${SITE_URL}/images/lone-star-logo-small.png`,
       address: {
         "@type": "PostalAddress",
-        streetAddress: "1781 W 14th St.",
-        addressLocality: "Bartlesville",
-        addressRegion: "OK",
-        postalCode: "74003",
+        streetAddress: bartlesville.street,
+        addressLocality: bartlesville.city,
+        addressRegion: bartlesville.state,
+        postalCode: bartlesville.zip,
         addressCountry: "US",
       },
     },
